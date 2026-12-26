@@ -11,7 +11,17 @@ Proyecto personal. Kotlin + Jetpack Compose for TV.
 
 **Estado (30-oct-2026):** la app compila, pasa lint (0 errores) y funciona en el emulador de
 Android TV 12 (navegación, menú, Mover, ocultar, protector y sin internet probados; usa unos 46 MB de RAM).
-Desde el 30-oct-2026 es la pantalla de inicio de la tele de la sala, con fondos propios. La tele del cuarto usa otro diseño, en la rama `cuarto-batman`.
+Desde el 30-oct-2026 es la pantalla de inicio de la tele de la sala, con fondos propios. Desde el 26-dic-2026 la tele del cuarto usa el diseño **Cristal**.
+
+### Tres diseños, una app
+| Diseño | Rama | Descarga |
+|---|---|---|
+| **Sala:** estilo Apple TV, barra lateral y cuadrícula de 6 | `main` | [`mi-tv-sala.apk`](https://github.com/DimitriMedNov/launcher-tv/releases/download/v0.1.0/mi-tv-sala.apk) |
+| **Cristal:** pestañas de cristal arriba, cuadrícula de 5 con una lente que se desliza, paneles de Entradas y Ajustes | `cuarto-cristal` | [`mi-tv-cuarto-cristal.apk`](https://github.com/DimitriMedNov/launcher-tv/releases/download/v0.1.0/mi-tv-cuarto-cristal.apk) |
+| **La ciudad:** cada app es un edificio, menú radial y modo noche | `cuarto-batman` | [`mi-tv-cuarto.apk`](https://github.com/DimitriMedNov/launcher-tv/releases/download/v0.1.0/mi-tv-cuarto.apk) |
+
+![Diseño Cristal en la tele del cuarto](capturas/cristal/inicio.jpg)
+![Ajustes rápidos del diseño Cristal](capturas/cristal/ajustes.jpg)
 
 Las capturas de esta versión (sala) se están rehaciendo con el fondo nuevo. La comparación
 contra el diseño está en [`docs/auditoria-diseno.md`](docs/auditoria-diseno.md). Las capturas de la
