@@ -52,11 +52,11 @@
             </intent-filter>
         </service>
 
-        <!-- Protector de pantalla del sistema (la ciudad). Se elige por adb. -->
+        <!-- Protector de pantalla del sistema (diseño Cristal). Se elige por adb. -->
         <service
-            android:name=".ui.cuarto.CityDream"
+            android:name=".ui.cristal.CristalDream"
             android:exported="true"
-            android:label="Mi TV · Ciudad"
+            android:label="Mi TV · Cristal"
             android:permission="android.permission.BIND_DREAM_SERVICE">
             <intent-filter>
                 <action android:name="android.service.dreams.DreamService" />

@@ -25,7 +25,8 @@ Pantalla de inicio propia (launcher) para Android TV, estilo Apple TV, para las 
 - Cuarto: IP local de la tele, Android 11, solo 1.8 GB de RAM: vigilar el rendimiento del video de fondo.
 - Sala (30-oct-2026): Mi TV ya es la pantalla de inicio. Projectivy está desactivado (`pm disable-user`), no borrado; su servicio de accesibilidad está apagado. Aerial Views desinstalado y protector del sistema apagado (`screensaver_enabled 0`); `screen_off_timeout` subido de 60 s a 20 min para que salga el protector propio.
 - Cuarto (30-oct-2026): rama `cuarto-batman` con el diseño "La ciudad" (`diseno/Launcher TV Batman/`). Mi TV es la pantalla de inicio y el protector del sistema (`CityDream`); Projectivy desactivado (`pm disable-user`), Aerial Views sigue instalado pero ya no es el protector. Falta activar el servicio de accesibilidad del temporizador y el permiso de notificaciones (comandos en el README). `screen_off_timeout` sigue en 60 s.
-- La rama `main` es la sala y `cuarto-batman` el cuarto: no mezclar sin preguntar.
+- Cuarto (26-dic-2026): ahora lleva la rama `cuarto-cristal` (sale de `cuarto-batman`; código en `ui/cristal/`), con el diseño "Cristal 2" del lienzo "Mi TV · Cristal (prototipo)": pestañas de cristal arriba, cuadrícula de 5 apps y paneles de Entradas y Ajustes. Fondos: 11 fotos a 1920×1080 (sin videos). El protector del sistema es `.ui.cristal.CristalDream`. Android 11 no desenfoca lo de atrás: el cristal es un velo con degradado y filos de luz. Para volver a Batman: compilar `cuarto-batman`, instalarla y poner `screensaver_components` en `.ui.cuarto.CityDream`.
+- La rama `main` es la sala; `cuarto-batman` y `cuarto-cristal` son del cuarto: no mezclar sin preguntar.
 
 ## Reglas
 - Español, pasos literales y sin jerga sin explicar.

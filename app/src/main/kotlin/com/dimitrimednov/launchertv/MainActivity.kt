@@ -5,17 +5,17 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.viewModels
-import com.dimitrimednov.launchertv.ui.cuarto.CityApp
-import com.dimitrimednov.launchertv.ui.cuarto.CityViewModel
+import com.dimitrimednov.launchertv.ui.cristal.CristalApp
+import com.dimitrimednov.launchertv.ui.cristal.CristalViewModel
 
-/** Pantalla de inicio de la tele del cuarto (responde al botón Home). */
+/** Pantalla de inicio de la tele del cuarto, diseño "Cristal" (responde al botón Home). */
 class MainActivity : ComponentActivity() {
-    private val vm: CityViewModel by viewModels()
+    private val vm: CristalViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         if (intent.getBooleanExtra(EXTRA_DEMO, false)) vm.enableDemo()
-        setContent { CityApp(vm) }
+        setContent { CristalApp(vm) }
     }
 
     override fun onResume() {
